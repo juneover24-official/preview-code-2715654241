@@ -1,7 +1,7 @@
 {
   "qq_number": "2715654241",
   "group_number": "682586239",
-  "updated_at": "2026-11-30T02:38:56+00:00",
+  "updated_at": "2026-11-30T02:39:17+00:00",
   "skins": [
     {
       "name": "名字不建议加多余的符号",
@@ -22,6 +22,12 @@
       "thumb": "冬日来信-漂浮版音2Os26.bdi_py_26_light_thumb.png",
       "full": "冬日来信-漂浮版音2Os26.bdi_py_26_light_thumb.png",
       "file_id": "0f0988db9448451fe588e833bf00a179"
+    },
+    {
+      "name": "名字不建议加多余的符号",
+      "file": "冬日来信-漂浮版音1Os26.bdi",
+      "thumb": "冬日来信-漂浮版音1Os26.bdi_py_26_light_thumb.png",
+      "full": "冬日来信-漂浮版音1Os26.bdi_py_26_light_thumb.png"
     }
   ]
 }
