@@ -1,6 +1,7 @@
 {
   "qq_number": "2715654241",
   "group_number": "1138451701",
+  "updated_at": "2026-12-02T03:32:58+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -8,7 +9,13 @@
       "thumb": "秋日-漂浮版音2os26.bdi_py_26_light_thumb.png",
       "full": "秋日-漂浮版音2os26.bdi_py_26_light_thumb.png",
       "file_id": "1b16f3c60af5df70db92a291a4d019c3"
+    },
+    {
+      "name": "秋日-无漂浮版音1",
+      "file": "秋日-无漂浮版音1.bds",
+      "thumb": "秋日-无漂浮版音1.bds_py_26_light_thumb.png",
+      "full": "秋日-无漂浮版音1.bds_py_26_light_thumb.png",
+      "file_id": "3de950520a31f09033493d7f33de7438"
     }
-  ],
-  "updated_at": "2026-12-02T03:17:41+00:00"
+  ]
 }
