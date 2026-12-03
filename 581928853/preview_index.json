@@ -1,6 +1,7 @@
 {
   "qq_number": "2715654241",
   "group_number": "581928853",
+  "updated_at": "2026-12-03T10:54:30+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -8,7 +9,13 @@
       "thumb": "YK2-无漂浮版音2正常版.bdi_py_26_light_thumb.png",
       "full": "YK2-无漂浮版音2正常版.bdi_py_26_light_thumb.png",
       "file_id": "ec231d54964dd7de77c1cd45399321f2"
+    },
+    {
+      "name": "YK2-无漂浮版音2[正常版]",
+      "file": "YK2-无漂浮版音2正常版.bds",
+      "thumb": "YK2-无漂浮版音2正常版.bds_py_26_light_thumb.png",
+      "full": "YK2-无漂浮版音2正常版.bds_py_26_light_thumb.png",
+      "file_id": "e2560680b8f03d30ba65c6558942ecd5"
     }
-  ],
-  "updated_at": "2026-12-03T10:45:41+00:00"
+  ]
 }
