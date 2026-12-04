@@ -1,7 +1,7 @@
 {
   "qq_number": "2715654241",
   "group_number": "682586239",
-  "updated_at": "2026-12-04T08:10:50+00:00",
+  "updated_at": "2026-12-04T08:11:01+00:00",
   "skins": [
     {
       "name": "名字不建议加多余的符号",
@@ -70,6 +70,13 @@
       "thumb": "海苔喵-无漂浮版音2Os26.bdi_py_26_light_thumb.png",
       "full": "海苔喵-无漂浮版音2Os26.bdi_py_26_light_thumb.png",
       "file_id": "9fb59d32f8580bb6a4629510e78fe0b3"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "海苔喵-无漂浮版音1Os26.bdi",
+      "thumb": "海苔喵-无漂浮版音1Os26.bdi_py_26_light_thumb.png",
+      "full": "海苔喵-无漂浮版音1Os26.bdi_py_26_light_thumb.png",
+      "file_id": "1a4322063645efb4b95a07a2c1c6054f"
     }
   ]
 }
