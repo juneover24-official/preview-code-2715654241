@@ -1,7 +1,7 @@
 {
   "qq_number": "2715654241",
   "group_number": "1124169409",
-  "updated_at": "2026-11-25T14:04:17+00:00",
+  "updated_at": "2026-12-06T13:06:46+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -282,6 +282,13 @@
       "thumb": "手帐日记-漂浮版音1os26.bdi_py_26_light_thumb.png",
       "full": "手帐日记-漂浮版音1os26.bdi_py_26_light_thumb.png",
       "file_id": "9fad1c6158d35a91ed19e94f0297b240"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "紫藤花语-漂浮版音2os26.bdi",
+      "thumb": "紫藤花语-漂浮版音2os26.bdi_py_26_light_thumb.png",
+      "full": "紫藤花语-漂浮版音2os26.bdi_py_26_light_thumb.png",
+      "file_id": "d47c308777a817de6e8d013f1bacc140"
     }
   ]
 }
