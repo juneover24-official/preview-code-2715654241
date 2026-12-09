@@ -1,7 +1,7 @@
 {
   "qq_number": "2715654241",
   "group_number": "1124169409",
-  "updated_at": "2026-12-09T07:16:29+00:00",
+  "updated_at": "2026-12-09T07:17:08+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -324,6 +324,13 @@
       "thumb": "小栗猫-音1os26.bdi_py_26_light_thumb.png",
       "full": "小栗猫-音1os26.bdi_py_26_light_thumb.png",
       "file_id": "216e8605ad7a087a3d6244c728ca8cda"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "小栗猫-音2os26.bdi",
+      "thumb": "小栗猫-音2os26.bdi_py_26_light_thumb.png",
+      "full": "小栗猫-音2os26.bdi_py_26_light_thumb.png",
+      "file_id": "ccbccdd2c8cf7efc251893c6b3734f73"
     }
   ]
 }
