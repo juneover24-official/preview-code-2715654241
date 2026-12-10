@@ -1,7 +1,7 @@
 {
   "qq_number": "2715654241",
   "group_number": "682586239",
-  "updated_at": "2026-12-06T03:48:12+00:00",
+  "updated_at": "2026-12-10T04:54:34+00:00",
   "skins": [
     {
       "name": "名字不建议加多余的符号",
@@ -105,6 +105,13 @@
       "thumb": "海苔喵-无漂浮版音1.bds_py_26_light_thumb.png",
       "full": "海苔喵-无漂浮版音1.bds_py_26_light_thumb.png",
       "file_id": "5dd9d6d22447c428726d5c89566d6fe2"
+    },
+    {
+      "name": "海苔喵-无漂浮版音2",
+      "file": "海苔喵-无漂浮版音2.bds",
+      "thumb": "海苔喵-无漂浮版音2.bds_py_26_light_thumb.png",
+      "full": "海苔喵-无漂浮版音2.bds_py_26_light_thumb.png",
+      "file_id": "819243cb806c54a4d9232d42d3ab6381"
     }
   ]
 }
