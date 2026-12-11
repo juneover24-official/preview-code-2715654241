@@ -1,7 +1,7 @@
 {
   "qq_number": "2715654241",
   "group_number": "1124169409",
-  "updated_at": "2026-12-11T04:08:48+00:00",
+  "updated_at": "2026-12-11T04:08:55+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -338,6 +338,13 @@
       "thumb": "锲茶屋草莓-无漂浮版音1os26.bdi_py_26_light_thumb.png",
       "full": "锲茶屋草莓-无漂浮版音1os26.bdi_py_26_light_thumb.png",
       "file_id": "2566e71803c9d7b1c275eefd338e775c"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "锲茶屋草莓-无漂浮版音2os26.bdi",
+      "thumb": "锲茶屋草莓-无漂浮版音2os26.bdi_py_26_light_thumb.png",
+      "full": "锲茶屋草莓-无漂浮版音2os26.bdi_py_26_light_thumb.png",
+      "file_id": "74c4c0295b89a68e4598d545cf0ded5f"
     }
   ]
 }
