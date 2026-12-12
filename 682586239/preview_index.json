@@ -1,7 +1,7 @@
 {
   "qq_number": "2715654241",
   "group_number": "682586239",
-  "updated_at": "2026-12-12T13:30:25+00:00",
+  "updated_at": "2026-12-12T13:35:07+00:00",
   "skins": [
     {
       "name": "名字不建议加多余的符号",
@@ -126,6 +126,13 @@
       "thumb": "薄巧美食-无漂浮版音1Os26.bdi_py_26_light_thumb.png",
       "full": "薄巧美食-无漂浮版音1Os26.bdi_py_26_light_thumb.png",
       "file_id": "8960d460aa2d6dee61f233ef8c6d7411"
+    },
+    {
+      "name": "溟の底包包",
+      "file": "薄巧美食-无漂浮版音2Os26.bdi",
+      "thumb": "薄巧美食-无漂浮版音2Os26.bdi_py_26_light_thumb.png",
+      "full": "薄巧美食-无漂浮版音2Os26.bdi_py_26_light_thumb.png",
+      "file_id": "42dc3f5b4bc7aa924b3506c1c2ed19f5"
     }
   ]
 }
