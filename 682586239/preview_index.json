@@ -1,7 +1,7 @@
 {
   "qq_number": "2715654241",
   "group_number": "682586239",
-  "updated_at": "2026-12-12T13:43:47+00:00",
+  "updated_at": "2026-12-13T13:14:30+00:00",
   "skins": [
     {
       "name": "名字不建议加多余的符号",
@@ -140,6 +140,13 @@
       "thumb": "薄巧美食-漂浮版音1Os26.bdi_py_26_light_thumb.png",
       "full": "薄巧美食-漂浮版音1Os26.bdi_py_26_light_thumb.png",
       "file_id": "002464bf6ff120bc822b26f7c5f598b4"
+    },
+    {
+      "name": "薄巧美食-无漂浮版音1",
+      "file": "薄巧美食-无漂浮版音1.bds",
+      "thumb": "薄巧美食-无漂浮版音1.bds_py_26_light_thumb.png",
+      "full": "薄巧美食-无漂浮版音1.bds_py_26_light_thumb.png",
+      "file_id": "cce1d58a1691f0a41045e9d438875aba"
     }
   ]
 }
