@@ -1,7 +1,7 @@
 {
   "qq_number": "2715654241",
   "group_number": "682586239",
-  "updated_at": "2026-12-17T12:31:20+00:00",
+  "updated_at": "2026-12-17T12:31:28+00:00",
   "skins": [
     {
       "name": "名字不建议加多余的符号",
@@ -157,13 +157,6 @@
     },
     {
       "name": "乐妍底包",
-      "file": "清洁卫士-无漂浮版音2.bdi",
-      "thumb": "清洁卫士-无漂浮版音2.bdi_py_26_light_thumb.png",
-      "full": "清洁卫士-无漂浮版音2.bdi_py_26_light_thumb.png",
-      "file_id": "e5539e216820f0d643d9815f3d8fbdce"
-    },
-    {
-      "name": "乐妍底包",
       "file": "清洁卫士-漂浮版音2.bdi",
       "thumb": "清洁卫士-漂浮版音2.bdi_py_26_light_thumb.png",
       "full": "清洁卫士-漂浮版音2.bdi_py_26_light_thumb.png",
@@ -175,6 +168,13 @@
       "thumb": "清洁卫士-无漂浮版音1.bdi_py_26_light_thumb.png",
       "full": "清洁卫士-无漂浮版音1.bdi_py_26_light_thumb.png",
       "file_id": "b4e45879b7017408712d327066cc563c"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "清洁卫士-无漂浮版音2.bdi",
+      "thumb": "清洁卫士-无漂浮版音2.bdi_py_26_light_thumb.png",
+      "full": "清洁卫士-无漂浮版音2.bdi_py_26_light_thumb.png",
+      "file_id": "e5539e216820f0d643d9815f3d8fbdce"
     }
   ]
 }
