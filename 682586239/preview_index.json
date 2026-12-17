@@ -1,7 +1,7 @@
 {
   "qq_number": "2715654241",
   "group_number": "682586239",
-  "updated_at": "2026-12-13T13:14:30+00:00",
+  "updated_at": "2026-12-17T12:30:27+00:00",
   "skins": [
     {
       "name": "名字不建议加多余的符号",
@@ -147,6 +147,13 @@
       "thumb": "薄巧美食-无漂浮版音1.bds_py_26_light_thumb.png",
       "full": "薄巧美食-无漂浮版音1.bds_py_26_light_thumb.png",
       "file_id": "cce1d58a1691f0a41045e9d438875aba"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "清洁卫士-漂浮版音1.bdi",
+      "thumb": "清洁卫士-漂浮版音1.bdi_py_26_light_thumb.png",
+      "full": "清洁卫士-漂浮版音1.bdi_py_26_light_thumb.png",
+      "file_id": "a401e7e04784b47453deaebaee17afec"
     }
   ]
 }
