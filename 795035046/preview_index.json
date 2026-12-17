@@ -1,7 +1,7 @@
 {
   "qq_number": "2715654241",
   "group_number": "795035046",
-  "updated_at": "2026-12-17T12:32:58+00:00",
+  "updated_at": "2026-12-17T12:33:49+00:00",
   "skins": [
     {
       "name": "奥利奥版本1-无漂浮版音1",
@@ -37,6 +37,13 @@
       "thumb": "奥利奥版本1-无漂浮版音1特殊背景.bdi_py_26_light_thumb.png",
       "full": "奥利奥版本1-无漂浮版音1特殊背景.bdi_py_26_light_thumb.png",
       "file_id": "4662d27c892cb70d81ffd9bb5235aa74"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "奥利奥版本2-无漂浮版音1特殊背景.bdi",
+      "thumb": "奥利奥版本2-无漂浮版音1特殊背景.bdi_py_26_light_thumb.png",
+      "full": "奥利奥版本2-无漂浮版音1特殊背景.bdi_py_26_light_thumb.png",
+      "file_id": "975f7682c114c68d1f3c3429997f7c73"
     }
   ]
 }
