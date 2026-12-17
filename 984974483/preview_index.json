@@ -1,7 +1,7 @@
 {
   "qq_number": "2715654241",
   "group_number": "984974483",
-  "updated_at": "2026-12-17T17:11:17+00:00",
+  "updated_at": "2026-12-17T17:12:03+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -37,6 +37,13 @@
       "thumb": "小幸福-漂浮版音1.bds_py_26_light_thumb.png",
       "full": "小幸福-漂浮版音1.bds_py_26_light_thumb.png",
       "file_id": "43fdfb481e7a14f2efbed1024c40ee28"
+    },
+    {
+      "name": "小幸福-漂浮版音2",
+      "file": "小幸福-漂浮版音2.bds",
+      "thumb": "小幸福-漂浮版音2.bds_py_26_light_thumb.png",
+      "full": "小幸福-漂浮版音2.bds_py_26_light_thumb.png",
+      "file_id": "cd9df4895de675bb5b3637c8d9a754b9"
     }
   ]
 }
