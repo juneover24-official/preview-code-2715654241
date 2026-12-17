@@ -1,7 +1,7 @@
 {
   "qq_number": "2715654241",
   "group_number": "984974483",
-  "updated_at": "2026-12-17T13:31:36+00:00",
+  "updated_at": "2026-12-17T13:31:55+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -19,17 +19,17 @@
     },
     {
       "name": "乐妍底包",
-      "file": "小幸福-漂浮版音2.bdi",
-      "thumb": "小幸福-漂浮版音2.bdi_py_26_light_thumb.png",
-      "full": "小幸福-漂浮版音2.bdi_py_26_light_thumb.png",
-      "file_id": "39533292acd849ad16495298f24bad4a"
-    },
-    {
-      "name": "乐妍底包",
       "file": "小幸福-漂浮版音1.bdi",
       "thumb": "小幸福-漂浮版音1.bdi_py_26_light_thumb.png",
       "full": "小幸福-漂浮版音1.bdi_py_26_light_thumb.png",
       "file_id": "00b3d22ee8fd9a164852b3248d855bea"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "小幸福-漂浮版音2.bdi",
+      "thumb": "小幸福-漂浮版音2.bdi_py_26_light_thumb.png",
+      "full": "小幸福-漂浮版音2.bdi_py_26_light_thumb.png",
+      "file_id": "39533292acd849ad16495298f24bad4a"
     }
   ]
 }
