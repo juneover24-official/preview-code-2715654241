@@ -1,7 +1,7 @@
 {
   "qq_number": "2715654241",
   "group_number": "1109021620",
-  "updated_at": "2026-10-02T11:05:29+00:00",
+  "updated_at": "2026-12-21T12:23:53+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -254,6 +254,13 @@
       "thumb": "天使如你-无漂浮版-闷_透明.bdi_py_26_light_thumb.png",
       "full": "天使如你-无漂浮版-闷_透明.bdi_py_26_light_thumb.png",
       "file_id": "3be2464e9423aa919768a3fc5a1bce77"
+    },
+    {
+      "name": "泡温泉-无漂浮版音2",
+      "file": "泡温泉-无漂浮版音2.bds",
+      "thumb": "泡温泉-无漂浮版音2.bds_py_26_light_thumb.png",
+      "full": "泡温泉-无漂浮版音2.bds_py_26_light_thumb.png",
+      "file_id": "ab0742078d2344f32958eb3f36e5ce96"
     }
   ]
 }
