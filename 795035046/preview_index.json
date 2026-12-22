@@ -1,7 +1,7 @@
 {
   "qq_number": "2715654241",
   "group_number": "795035046",
-  "updated_at": "2026-12-22T08:54:22+00:00",
+  "updated_at": "2026-12-22T08:54:28+00:00",
   "skins": [
     {
       "name": "奥利奥版本1-无漂浮版音1",
@@ -96,17 +96,17 @@
     },
     {
       "name": "乐妍底包",
-      "file": "奇怪小萌物-无漂浮版音2特殊背景.bdi",
-      "thumb": "奇怪小萌物-无漂浮版音2特殊背景.bdi_py_26_light_thumb.png",
-      "full": "奇怪小萌物-无漂浮版音2特殊背景.bdi_py_26_light_thumb.png",
-      "file_id": "ca0914e5d3989bb9d672b30f4c422c9b"
-    },
-    {
-      "name": "乐妍底包",
       "file": "奇怪小萌物-漂浮版音2特殊背景.bdi",
       "thumb": "奇怪小萌物-漂浮版音2特殊背景.bdi_py_26_light_thumb.png",
       "full": "奇怪小萌物-漂浮版音2特殊背景.bdi_py_26_light_thumb.png",
       "file_id": "a084b56aa136d9a9c6cea217305711ba"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "奇怪小萌物-无漂浮版音2特殊背景.bdi",
+      "thumb": "奇怪小萌物-无漂浮版音2特殊背景.bdi_py_26_light_thumb.png",
+      "full": "奇怪小萌物-无漂浮版音2特殊背景.bdi_py_26_light_thumb.png",
+      "file_id": "ca0914e5d3989bb9d672b30f4c422c9b"
     }
   ]
 }
