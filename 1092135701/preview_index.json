@@ -1,7 +1,7 @@
 {
   "qq_number": "2715654241",
   "group_number": "1092135701",
-  "updated_at": "2026-11-11T15:28:35+00:00",
+  "updated_at": "2026-12-24T15:07:28+00:00",
   "skins": [
     {
       "name": "面包坊-无漂浮版音1",
@@ -142,6 +142,13 @@
       "thumb": "草莓炸锅-无漂浮版音2.bdi_py_26_light_thumb.png",
       "full": "草莓炸锅-无漂浮版音2.bdi_py_26_light_thumb.png",
       "file_id": "bc07a2d2f3db67294ba29449d4517a86"
+    },
+    {
+      "name": "草莓炸锅-无漂浮版音2",
+      "file": "草莓炸锅-无漂浮版音2.bds",
+      "thumb": "草莓炸锅-无漂浮版音2.bds_py_26_light_thumb.png",
+      "full": "草莓炸锅-无漂浮版音2.bds_py_26_light_thumb.png",
+      "file_id": "4d50a753b69a22b562f6a7a3530b335c"
     }
   ]
 }
