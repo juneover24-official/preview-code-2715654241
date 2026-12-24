@@ -1,7 +1,7 @@
 {
   "qq_number": "2715654241",
   "group_number": "2168067242",
-  "updated_at": "2026-12-24T07:25:55+00:00",
+  "updated_at": "2026-12-24T07:26:47+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -18,13 +18,6 @@
       "file_id": "d993f177c272075b1978209cfb79ccf7"
     },
     {
-      "name": "乐妍底包",
-      "file": "侦探芙糯子-无漂浮版音1.bdi",
-      "thumb": "侦探芙糯子-无漂浮版音1.bdi_py_26_light_thumb.png",
-      "full": "侦探芙糯子-无漂浮版音1.bdi_py_26_light_thumb.png",
-      "file_id": "c2a20f6186aef0a97b2072fe210424d7"
-    },
-    {
       "name": "侦探芙糯子-无漂浮版音2",
       "file": "侦探芙糯子-无漂浮版音2.bds",
       "thumb": "侦探芙糯子-无漂浮版音2.bds_py_26_light_thumb.png",
@@ -37,6 +30,13 @@
       "thumb": "侦探芙糯子-漂浮版音2.bdi_py_26_light_thumb.png",
       "full": "侦探芙糯子-漂浮版音2.bdi_py_26_light_thumb.png",
       "file_id": "643bd055d1cbb901bf1987be7d49e6f5"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "侦探芙糯子-无漂浮版音1.bdi",
+      "thumb": "侦探芙糯子-无漂浮版音1.bdi_py_26_light_thumb.png",
+      "full": "侦探芙糯子-无漂浮版音1.bdi_py_26_light_thumb.png",
+      "file_id": "c2a20f6186aef0a97b2072fe210424d7"
     }
   ]
 }
