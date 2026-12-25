@@ -1,7 +1,7 @@
 {
   "qq_number": "2715654241",
   "group_number": "2168067242",
-  "updated_at": "2026-12-24T07:26:54+00:00",
+  "updated_at": "2026-12-25T08:51:24+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -37,6 +37,13 @@
       "thumb": "侦探芙糯子-无漂浮版音1.bdi_py_26_light_thumb.png",
       "full": "侦探芙糯子-无漂浮版音1.bdi_py_26_light_thumb.png",
       "file_id": "c2a20f6186aef0a97b2072fe210424d7"
+    },
+    {
+      "name": "侦探芙糯子-无漂浮版音1",
+      "file": "侦探芙糯子-无漂浮版音1.bds",
+      "thumb": "侦探芙糯子-无漂浮版音1.bds_py_26_light_thumb.png",
+      "full": "侦探芙糯子-无漂浮版音1.bds_py_26_light_thumb.png",
+      "file_id": "c37e079cee7d535b46fc1c6999a573f6"
     }
   ]
 }
