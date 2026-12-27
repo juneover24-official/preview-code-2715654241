@@ -1,7 +1,7 @@
 {
   "qq_number": "2715654241",
   "group_number": "795035046",
-  "updated_at": "2026-12-22T13:00:27+00:00",
+  "updated_at": "2026-12-27T12:19:18+00:00",
   "skins": [
     {
       "name": "奥利奥版本1-无漂浮版音1",
@@ -135,6 +135,13 @@
       "thumb": "奥利奥版本1-漂浮版音2.bds_py_26_light_thumb.png",
       "full": "奥利奥版本1-漂浮版音2.bds_py_26_light_thumb.png",
       "file_id": "1259b58d10aab032c2a47c5c3e12841d"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "灰系考拉-漂浮版音1特殊背景.bdi",
+      "thumb": "灰系考拉-漂浮版音1特殊背景.bdi_py_26_light_thumb.png",
+      "full": "灰系考拉-漂浮版音1特殊背景.bdi_py_26_light_thumb.png",
+      "file_id": "1fb6e27e2c6b7ccb5c9e300d8f1ef75a"
     }
   ]
 }
