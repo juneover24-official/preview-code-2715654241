@@ -1,7 +1,7 @@
 {
   "qq_number": "2715654241",
   "group_number": "795035046",
-  "updated_at": "2026-12-30T12:23:32+00:00",
+  "updated_at": "2026-12-30T12:26:34+00:00",
   "skins": [
     {
       "name": "奥利奥版本1-无漂浮版音1",
@@ -261,6 +261,13 @@
       "thumb": "奇怪小萌物-无漂浮版音1.bds_py_26_light_thumb.png",
       "full": "奇怪小萌物-无漂浮版音1.bds_py_26_light_thumb.png",
       "file_id": "81bc6c9d72baff71378165dd2a6edef0"
+    },
+    {
+      "name": "灰系考拉-漂浮版音1",
+      "file": "灰系考拉-漂浮版音1.bds",
+      "thumb": "灰系考拉-漂浮版音1.bds_py_26_light_thumb.png",
+      "full": "灰系考拉-漂浮版音1.bds_py_26_light_thumb.png",
+      "file_id": "f18e1cf0ffd9809c42ae7f295ddd147b"
     }
   ]
 }
