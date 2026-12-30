@@ -1,7 +1,7 @@
 {
   "qq_number": "2715654241",
   "group_number": "795035046",
-  "updated_at": "2026-12-30T12:06:16+00:00",
+  "updated_at": "2026-12-30T12:06:32+00:00",
   "skins": [
     {
       "name": "奥利奥版本1-无漂浮版音1",
@@ -172,13 +172,6 @@
       "file_id": "e10e032db36dfceb51c83837c918f3e2"
     },
     {
-      "name": "奥利奥版本1-漂浮版音1",
-      "file": "奥利奥版本1-漂浮版音1.bds",
-      "thumb": "奥利奥版本1-漂浮版音1.bds_py_26_light_thumb.png",
-      "full": "奥利奥版本1-漂浮版音1.bds_py_26_light_thumb.png",
-      "file_id": "d73c825a2594972e97ce593d1ea6acb6"
-    },
-    {
       "name": "奥利奥版本1-漂浮版音2",
       "file": "奥利奥版本1-无漂浮版音2.bds",
       "thumb": "奥利奥版本1-无漂浮版音2.bds_py_26_light_thumb.png",
@@ -212,6 +205,13 @@
       "thumb": "奥利奥版本2-漂浮版音2.bds_py_26_light_thumb.png",
       "full": "奥利奥版本2-漂浮版音2.bds_py_26_light_thumb.png",
       "file_id": "935af33fa5ed724a0b3063054c79ff93"
+    },
+    {
+      "name": "奥利奥版本1-漂浮版音1",
+      "file": "奥利奥版本1-漂浮版音1.bds",
+      "thumb": "奥利奥版本1-漂浮版音1.bds_py_26_light_thumb.png",
+      "full": "奥利奥版本1-漂浮版音1.bds_py_26_light_thumb.png",
+      "file_id": "d73c825a2594972e97ce593d1ea6acb6"
     }
   ]
 }
