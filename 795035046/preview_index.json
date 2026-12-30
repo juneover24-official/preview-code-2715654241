@@ -1,7 +1,7 @@
 {
   "qq_number": "2715654241",
   "group_number": "795035046",
-  "updated_at": "2026-12-30T12:18:42+00:00",
+  "updated_at": "2026-12-30T12:19:36+00:00",
   "skins": [
     {
       "name": "奥利奥版本1-无漂浮版音1",
@@ -226,6 +226,13 @@
       "thumb": "圣诞-漂浮版音2.bds_py_26_light_thumb.png",
       "full": "圣诞-漂浮版音2.bds_py_26_light_thumb.png",
       "file_id": "4eceab38be34284581c2948b7b4ced3d"
+    },
+    {
+      "name": "圣诞-漂浮版音1",
+      "file": "圣诞-漂浮版音1.bds",
+      "thumb": "圣诞-漂浮版音1.bds_py_26_light_thumb.png",
+      "full": "圣诞-漂浮版音1.bds_py_26_light_thumb.png",
+      "file_id": "6bb042167f8e7e2bf285c39e25598e4b"
     }
   ]
 }
