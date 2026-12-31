@@ -1,7 +1,7 @@
 {
   "qq_number": "2715654241",
   "group_number": "2168067242",
-  "updated_at": "2026-12-31T09:08:05+00:00",
+  "updated_at": "2026-12-31T09:08:37+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -79,6 +79,13 @@
       "thumb": "纯白草莓-无漂浮版音2.bdi_py_26_light_thumb.png",
       "full": "纯白草莓-无漂浮版音2.bdi_py_26_light_thumb.png",
       "file_id": "e53dc7d8d374cf080539999b765c26b5"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "纯白草莓-无漂浮版音1.bdi",
+      "thumb": "纯白草莓-无漂浮版音1.bdi_py_26_light_thumb.png",
+      "full": "纯白草莓-无漂浮版音1.bdi_py_26_light_thumb.png",
+      "file_id": "4cbc2645b50d712e009d0112c032f0c6"
     }
   ]
 }
