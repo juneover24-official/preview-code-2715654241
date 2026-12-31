@@ -1,6 +1,7 @@
 {
   "qq_number": "2715654241",
   "group_number": "1142119393",
+  "updated_at": "2026-12-31T08:26:11+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -8,7 +9,13 @@
       "thumb": "圣诞-无漂浮版音1.bdi_py_26_light_thumb.png",
       "full": "圣诞-无漂浮版音1.bdi_py_26_light_thumb.png",
       "file_id": "83fb44bfffda1040d41a356e56cfebc8"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "圣诞-漂浮版音1.bdi",
+      "thumb": "圣诞-漂浮版音1.bdi_py_26_light_thumb.png",
+      "full": "圣诞-漂浮版音1.bdi_py_26_light_thumb.png",
+      "file_id": "f84a525b77b42e2689c6677fb74853ba"
     }
-  ],
-  "updated_at": "2026-12-31T08:25:31+00:00"
+  ]
 }
