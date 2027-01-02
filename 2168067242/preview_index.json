@@ -1,7 +1,7 @@
 {
   "qq_number": "2715654241",
   "group_number": "2168067242",
-  "updated_at": "2026-12-31T14:25:25+00:00",
+  "updated_at": "2027-01-02T06:59:40+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -114,6 +114,13 @@
       "thumb": "纯白草莓-无漂浮版音2.bds_py_26_light_thumb.png",
       "full": "纯白草莓-无漂浮版音2.bds_py_26_light_thumb.png",
       "file_id": "4437baf0e18f3f25245a6ed87c541392"
+    },
+    {
+      "name": "抹茶小蛋糕-无漂浮版音2",
+      "file": "抹茶小蛋糕-无漂浮版音2.bds",
+      "thumb": "抹茶小蛋糕-无漂浮版音2.bds_py_26_light_thumb.png",
+      "full": "抹茶小蛋糕-无漂浮版音2.bds_py_26_light_thumb.png",
+      "file_id": "e30bebe1b039e2c7918ed2698ede4fba"
     }
   ]
 }
