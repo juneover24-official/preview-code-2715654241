@@ -1,7 +1,7 @@
 {
   "qq_number": "2715654241",
   "group_number": "2168067242",
-  "updated_at": "2027-01-02T07:02:06+00:00",
+  "updated_at": "2027-01-02T07:02:13+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -130,13 +130,6 @@
       "file_id": "fae0c444887419a42109ff4d213fa58b"
     },
     {
-      "name": "抹茶小蛋糕-漂浮版音1",
-      "file": "抹茶小蛋糕-漂浮版音1.bds",
-      "thumb": "抹茶小蛋糕-漂浮版音1.bds_py_26_light_thumb.png",
-      "full": "抹茶小蛋糕-漂浮版音1.bds_py_26_light_thumb.png",
-      "file_id": "58d70ef224f39343afdb8f1e28c75bb7"
-    },
-    {
       "name": "乐妍底包",
       "file": "抹茶小蛋糕-无漂浮版音1.bdi",
       "thumb": "抹茶小蛋糕-无漂浮版音1.bdi_py_26_light_thumb.png",
@@ -170,6 +163,13 @@
       "thumb": "抹茶小蛋糕-漂浮版音2.bds_py_26_light_thumb.png",
       "full": "抹茶小蛋糕-漂浮版音2.bds_py_26_light_thumb.png",
       "file_id": "95f11311b6657520adaa843ff714bb23"
+    },
+    {
+      "name": "抹茶小蛋糕-漂浮版音1",
+      "file": "抹茶小蛋糕-漂浮版音1.bds",
+      "thumb": "抹茶小蛋糕-漂浮版音1.bds_py_26_light_thumb.png",
+      "full": "抹茶小蛋糕-漂浮版音1.bds_py_26_light_thumb.png",
+      "file_id": "58d70ef224f39343afdb8f1e28c75bb7"
     }
   ]
 }
